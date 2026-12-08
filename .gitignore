@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Per-fold generated outputs are reproducible but bulky.
+# Remove this line if you deliberately want to archive every fold on GitHub.
+ANN_leave_one_group_out_results/fold_*/
+
+# Local temporary files
+*.tmp
+~$*

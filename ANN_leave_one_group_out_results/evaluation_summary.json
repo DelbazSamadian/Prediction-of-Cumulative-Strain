@@ -1,0 +1,17 @@
+{
+  "outer_group": "Sample",
+  "n_groups": 5,
+  "pooled_outer_metrics": {
+    "N": 1873,
+    "R2": 0.01049319545475591,
+    "RMSE": 0.01748648382215048,
+    "MAE": 0.0074227512432674374
+  },
+  "macro_group_metrics": {
+    "R2": -0.09883208114090361,
+    "RMSE": 0.015185452434252848,
+    "MAE": 0.007303473600312566
+  },
+  "r2_defined_groups": 5,
+  "note": "Pooled metrics weight rows; macro metrics weight groups equally. These are outer held-out predictions, not refit training scores."
+}

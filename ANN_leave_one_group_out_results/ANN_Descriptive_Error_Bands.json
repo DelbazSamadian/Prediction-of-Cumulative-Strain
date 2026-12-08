@@ -1,0 +1,6 @@
+{
+  "scale_factor": 10.9019082925841,
+  "positive_pairs": 1873,
+  "excluded_nonpositive_pairs": 0,
+  "interpretation": "Descriptive 95th percentile of absolute log ratios on these same plotted observations; not a calibrated prediction interval."
+}
