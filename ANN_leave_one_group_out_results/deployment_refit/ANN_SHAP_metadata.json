@@ -1,8 +1,0 @@
-{
-  "model": "All-data deployment refit",
-  "output_units": "percentage points of strain",
-  "n_background": 50,
-  "n_explained": 150,
-  "expected_value": 1.3539630588255394,
-  "interpretation": "Descriptive model explanation; not held-out validation or causal effect."
-}
