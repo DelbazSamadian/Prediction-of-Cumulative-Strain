@@ -1,0 +1,63 @@
+{
+    "model_type": "TabularMLP",
+    "target_trained_on": "y_log10",
+    "target_inverse": "Cumulative_strain = 10 ** y_log10 - 1e-6",
+    "eps": 1e-06,
+    "features": [
+        "Confining_pressure (kPa)",
+        "CSR",
+        "Natural_density (kg/m3)",
+        "Water_content (%)",
+        "Liquid_limit (%)",
+        "Plastic_limit (%)",
+        "Plasticity_index",
+        "log10_N_cycles"
+    ],
+    "uses_x_scaler": true,
+    "uses_y_scaler": true,
+    "x_scaler_path": "ann_x_scaler.joblib",
+    "y_scaler_path": "ann_y_scaler.joblib",
+    "best_params": {
+        "width": 384,
+        "depth": 4,
+        "dropout": 3.609041702670366e-05,
+        "activation": "gelu",
+        "lr": 0.0006887550337049019,
+        "weight_decay": 1.244960349316905e-06,
+        "batch_size": 64,
+        "patience": 80,
+        "min_delta": 1e-05,
+        "grad_clip": 1.0,
+        "lr_patience": 20
+    },
+    "final_epochs": 392,
+    "scale_factor_95PB": 1.1779195529723647,
+    "metrics_log_space": {
+        "train": {
+            "R2": 0.9955697044315605,
+            "MSE": 0.001360778114758432,
+            "RMSE": 0.03688872612002794,
+            "MAE": 0.023957788944244385
+        },
+        "validation": {
+            "R2": 0.9863706061648938,
+            "MSE": 0.004195634741336107,
+            "RMSE": 0.06477371952679657,
+            "MAE": 0.03401879221200943
+        }
+    },
+    "metrics_original_strain": {
+        "train": {
+            "R2": 0.9955666765430196,
+            "MSE": 1.4820481845461313e-06,
+            "RMSE": 0.0012173940136809163,
+            "MAE": 0.0004897580372753951
+        },
+        "validation": {
+            "R2": 0.9946958056844497,
+            "MSE": 1.3196112636711054e-06,
+            "RMSE": 0.0011487433410780257,
+            "MAE": 0.0005004085899049194
+        }
+    }
+}
