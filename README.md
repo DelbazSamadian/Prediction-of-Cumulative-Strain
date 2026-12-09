@@ -102,8 +102,8 @@ These values describe the validation data used during model development and shou
 
 Developed by:
 
-- Delbaz Samadian
 - Maria Ferentinou
+- Delbaz Samadian
 - Michaela Gkantou
 - Georgios Nikitas
 
